@@ -26,12 +26,6 @@ Jump to: [Attorneys and counsel (89)](#attorneys-and-counsel-89) · [Paralegal a
 
 The location or the title in the posting says remote. Jobs marked hybrid are left out, and some jobs need you to live or be licensed in one state, so the location column names it when the posting does.
 
-**126 open postings from 65 employers on our board**.
-
-**Employers with the most open roles:** Allstate (18), Affirm (6), Tyson and Mendes (6), Coinbase (5), Airbnb (4), DoorDash (4). 90 postings state pay and 5 state a closing date.
-
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/remote-legal-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
-
 ## Attorneys and counsel (89)
 
 | Employer | Role | Location | Level | Pay per year | Posted | Link |
@@ -184,6 +178,14 @@ These are the newest roles on our board. The employer shows here on the date giv
 |---|---|---|---|
 | Community Association (HOA) Attorney - Remote, Florida | Remote, listed in Jacksonville, FL | 2+ yrs | [Opens Jan 1](https://www.bellavego.com/law/experienced/real-estate-law?utm_source=github&utm_medium=list&utm_campaign=remote-legal-jobs&utm_content=remote-legal-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=62e59a1&utm_source=github&utm_medium=list&utm_campaign=remote-legal-jobs&utm_content=remote-legal-jobs.locked-trial) |
 | Senior Principal Regulatory Affairs Specialist (Remote) | Remote, listed in Portage, MI | 10+ yrs | [Opens Jan 1](https://www.bellavego.com/law/experienced/regulatory-healthcare-law?utm_source=github&utm_medium=list&utm_campaign=remote-legal-jobs&utm_content=remote-legal-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=90ad6d4&utm_source=github&utm_medium=list&utm_campaign=remote-legal-jobs&utm_content=remote-legal-jobs.locked-trial) |
+
+## This list in numbers
+
+**126 open postings from 65 employers on our board**.
+
+**Employers with the most open roles:** Allstate (18), Affirm (6), Tyson and Mendes (6), Coinbase (5), Airbnb (4), DoorDash (4). 90 postings state pay and 5 state a closing date.
+
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/remote-legal-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## How to read this list
 
