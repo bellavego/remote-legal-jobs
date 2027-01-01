@@ -2,7 +2,7 @@
 
 Remote attorney, in-house counsel, paralegal and compliance jobs in the US.
 
-**132 jobs free to read.** Updated January 1, 2027, once a day from employers' and recruiters' own career sites. [Search and filter](https://www.bellavego.com/law?utm_source=github&utm_medium=list&utm_campaign=remote-legal-jobs&utm_content=remote-legal-jobs.top-search).
+**133 jobs free to read.** Updated January 1, 2027, once a day from employers' and recruiters' own career sites. [Search and filter](https://www.bellavego.com/law?utm_source=github&utm_medium=list&utm_campaign=remote-legal-jobs&utm_content=remote-legal-jobs.top-search).
 
 **[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=remote-legal-jobs&utm_content=remote-legal-jobs.top-account).** Free account with Google, no card. You need it to apply, and it shows the 5 newest roles here now ([titles](#new-in-the-last-3-days-5)).
 
@@ -23,7 +23,7 @@ Remote attorney, in-house counsel, paralegal and compliance jobs in the US.
 - **Jan 10** · [Legal Intern, Policy](https://www.bellavego.com/jobs/airbnb-legal-intern-policy-4b0e18d?utm_source=github&utm_medium=list&utm_campaign=remote-legal-jobs&utm_content=remote-legal-jobs.top-closing) · Airbnb · Remote, US · $100K yearly rate
 - **Jan 31** · [2027 Summer Law Clerkships](https://www.bellavego.com/jobs/national-center-for-youth-law-2027-summer-law-clerkships-ae788ef?utm_source=github&utm_medium=list&utm_campaign=remote-legal-jobs&utm_content=remote-legal-jobs.top-closing) · National Center for Youth Law · Remote, US · $7.5K yearly rate
 
-Jump to: [Attorneys and counsel (94)](#attorneys-and-counsel-94) · [Paralegal and legal support (14)](#paralegal-and-legal-support-14) · [Compliance, privacy and other legal jobs (14)](#compliance-privacy-and-other-legal-jobs-14) · [Law students (10)](#law-students-10) · [New in the last 3 days (5)](#new-in-the-last-3-days-5)
+Jump to: [Attorneys and counsel (94)](#attorneys-and-counsel-94) · [Paralegal and legal support (14)](#paralegal-and-legal-support-14) · [Compliance, privacy and other legal jobs (14)](#compliance-privacy-and-other-legal-jobs-14) · [Law students (11)](#law-students-11) · [New in the last 3 days (5)](#new-in-the-last-3-days-5)
 
 **Closest lists:** [In-House Legal and General Counsel Jobs](https://github.com/bellavego/in-house-legal-jobs) · [Paralegal and Legal Jobs That Don't Require a JD](https://github.com/bellavego/paralegal-jobs-no-jd) · [Lateral Attorney Jobs (2-5 Years Experience)](https://github.com/bellavego/lateral-attorney-jobs) · [Compliance, Privacy and Risk Jobs](https://github.com/bellavego/compliance-risk-jobs)
 
@@ -166,7 +166,7 @@ The location or the title in the posting says remote. Jobs marked hybrid are lef
 | [Affirm](https://www.bellavego.com/firms/affirm?utm_source=github&utm_medium=list&utm_campaign=remote-legal-jobs&utm_content=remote-legal-jobs.firm) | [Compliance Manager, Card](https://www.bellavego.com/jobs/affirm-compliance-manager-card-beb2f20?utm_source=github&utm_medium=list&utm_campaign=remote-legal-jobs&utm_content=remote-legal-jobs.role) | Remote, US | 3+ yrs | $165K-$225K | Dec 1 | [Apply](https://www.bellavego.com/jobs/affirm-compliance-manager-card-beb2f20?utm_source=github&utm_medium=list&utm_campaign=remote-legal-jobs&utm_content=remote-legal-jobs.apply) |
 | Stout | [Director - BV Litigation](https://www.bellavego.com/jobs/stout-director-bv-litigation-f0c0266?utm_source=github&utm_medium=list&utm_campaign=remote-legal-jobs&utm_content=remote-legal-jobs.role) | Remote (NJ) | 8+ yrs | $145K-$300K | Nov 30 | [Apply](https://www.bellavego.com/jobs/stout-director-bv-litigation-f0c0266?utm_source=github&utm_medium=list&utm_campaign=remote-legal-jobs&utm_content=remote-legal-jobs.apply) |
 
-## Law students (10)
+## Law students (11)
 
 | Employer | Role | Location | Level | Pay per year | Posted | Link |
 |---|---|---|---|---|---|---|
@@ -178,6 +178,7 @@ The location or the title in the posting says remote. Jobs marked hybrid are lef
 | [Airbnb](https://www.bellavego.com/firms/airbnb/1l-summer?utm_source=github&utm_medium=list&utm_campaign=remote-legal-jobs&utm_content=remote-legal-jobs.firm) | [Legal Intern, General Counsel](https://www.bellavego.com/jobs/airbnb-legal-intern-general-counsel-1b03c05?utm_source=github&utm_medium=list&utm_campaign=remote-legal-jobs&utm_content=remote-legal-jobs.role) · **closes Jan 4** | Remote, US | 1L | $100K | Dec 16 | [Apply](https://www.bellavego.com/jobs/airbnb-legal-intern-general-counsel-1b03c05?utm_source=github&utm_medium=list&utm_campaign=remote-legal-jobs&utm_content=remote-legal-jobs.apply) |
 | Transgender Law Center | [Law Student Intern - Summer 2027](https://www.bellavego.com/jobs/transgender-law-center-law-student-intern-summer-2027-3039ceb?utm_source=github&utm_medium=list&utm_campaign=remote-legal-jobs&utm_content=remote-legal-jobs.role) | Remote, US | Summer 2027 |  | Dec 16 | [Apply](https://www.bellavego.com/jobs/transgender-law-center-law-student-intern-summer-2027-3039ceb?utm_source=github&utm_medium=list&utm_campaign=remote-legal-jobs&utm_content=remote-legal-jobs.apply) |
 | National Center for Youth Law | [2027 Summer Law Clerkships](https://www.bellavego.com/jobs/national-center-for-youth-law-2027-summer-law-clerkships-ae788ef?utm_source=github&utm_medium=list&utm_campaign=remote-legal-jobs&utm_content=remote-legal-jobs.role) · **closes Jan 31** | Remote, US | 2L | $7.5K | Dec 7 | [Apply](https://www.bellavego.com/jobs/national-center-for-youth-law-2027-summer-law-clerkships-ae788ef?utm_source=github&utm_medium=list&utm_campaign=remote-legal-jobs&utm_content=remote-legal-jobs.apply) |
+| Wikimedia Foundation | [Legal Fellow (Summer 2027)](https://www.bellavego.com/jobs/wikimedia-foundation-legal-fellow-summer-2027-6d7086f?utm_source=github&utm_medium=list&utm_campaign=remote-legal-jobs&utm_content=remote-legal-jobs.role) | Remote, US | Summer 2027 | $75K-$115K | Dec 2 | [Apply](https://www.bellavego.com/jobs/wikimedia-foundation-legal-fellow-summer-2027-6d7086f?utm_source=github&utm_medium=list&utm_campaign=remote-legal-jobs&utm_content=remote-legal-jobs.apply) |
 | Jackson LLP Healthcare Lawyers | [Law Clerk (2L or 3L) - Remote (Illinois or Wisconsin)](https://www.bellavego.com/jobs/jackson-llp-healthcare-lawyers-law-clerk-2l-or-3l-remote-illinois-or-wisconsin-ee8d8a8?utm_source=github&utm_medium=list&utm_campaign=remote-legal-jobs&utm_content=remote-legal-jobs.role) | Remote, listed in Evanston, IL | 2L | $62K | Nov 23 | [Apply](https://www.bellavego.com/jobs/jackson-llp-healthcare-lawyers-law-clerk-2l-or-3l-remote-illinois-or-wisconsin-ee8d8a8?utm_source=github&utm_medium=list&utm_campaign=remote-legal-jobs&utm_content=remote-legal-jobs.apply) |
 | Muon Space | [Legal Intern (Summer 2027)](https://www.bellavego.com/jobs/muon-space-legal-intern-summer-2027-3f69037?utm_source=github&utm_medium=list&utm_campaign=remote-legal-jobs&utm_content=remote-legal-jobs.role) | Remote, US | Summer 2027 | $104K | Sep 30 | [Apply](https://www.bellavego.com/jobs/muon-space-legal-intern-summer-2027-3f69037?utm_source=github&utm_medium=list&utm_campaign=remote-legal-jobs&utm_content=remote-legal-jobs.apply) |
 
@@ -195,9 +196,9 @@ These are the newest roles on our board. The employer shows here on the date giv
 
 ## This list in numbers
 
-**137 open postings from 71 employers on our board**.
+**138 open postings from 72 employers on our board**.
 
-**Employers with the most open roles:** Allstate (18), Affirm (6), Tyson and Mendes (6), Coinbase (5), Airbnb (4), DoorDash (4). 98 postings state pay and 5 state a closing date.
+**Employers with the most open roles:** Allstate (18), Affirm (6), Tyson and Mendes (6), Coinbase (5), Airbnb (4), DoorDash (4). 99 postings state pay and 5 state a closing date.
 
 **Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/remote-legal-jobs/issues/new?template=role.yml).
 
